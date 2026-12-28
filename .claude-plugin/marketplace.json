@@ -1,0 +1,14 @@
+{
+  "name": "no-ae-skills",
+  "description": "Claude skills for typography animation, transitions and effects. No After Effects.",
+  "owner": {
+    "name": "Luxury Raani"
+  },
+  "plugins": [
+    {
+      "name": "no-ae-skills",
+      "source": "./",
+      "description": "Claude skills for typography animation, transitions and effects. No After Effects."
+    }
+  ]
+}

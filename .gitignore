@@ -1,0 +1,11 @@
+__pycache__/
+*.onnx
+*.onnx.part
+.lib/
+work/
+demo/
+*.mp4
+*.mov
+*.wav
+*.mp3
+.DS_Store

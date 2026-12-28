@@ -1,0 +1,76 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "transition": "whip",
+ "clips": {
+  "1": "clip1.mp4",
+  "2": "clip2.mp4"
+ },
+ "colors": {
+  "text": [
+   "#ffffff",
+   "#eef3ff"
+  ],
+  "accent": [
+   "#ffe9a8",
+   "#ffc83d",
+   "#f29a0c"
+  ],
+  "side": "#4a3108",
+  "glow": 0.45
+ },
+ "shots": [
+  {
+   "clip": "1",
+   "from": 0.1,
+   "to": 3.0,
+   "darken": 0.8,
+   "text": [
+    {
+     "style": "block",
+     "words": "The@.3 *camera@.5 / moves@.9",
+     "x": 700,
+     "y": 330,
+     "size": 95,
+     "layer": "behind",
+     "follow": 0.3,
+     "enter": "punch"
+    },
+    {
+     "style": "block",
+     "words": "the@1.4 text@1.6 / *stays@1.9",
+     "x": 1400,
+     "y": 560,
+     "size": 95,
+     "layer": "behind",
+     "follow": 0.3,
+     "enter": "slide"
+    }
+   ]
+  },
+  {
+   "clip": "2",
+   "from": 0.1,
+   "to": 3.0,
+   "darken": 0.8,
+   "transition": "zoom",
+   "hits": [
+    0.8
+   ],
+   "text": [
+    {
+     "style": "block",
+     "words": "Comment@.4 / *“MOTION”@.8",
+     "x": 960,
+     "y": 850,
+     "size": 110,
+     "layer": "front",
+     "accent_size": 1.3,
+     "follow": 0.8
+    }
+   ]
+  }
+ ]
+}

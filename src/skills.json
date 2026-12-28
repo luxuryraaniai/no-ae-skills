@@ -1,0 +1,71 @@
+{
+ "opus-3d-text": {
+  "title": "OPUS: 3D words inside your room",
+  "keyword": "OPUS",
+  "description": "Puts solid 3D sentence blocks into a talking video, tracked to the camera and hidden behind the person. Use for 3D text, words in the room, tracked captions, circular text around the head.",
+  "body": "The words look like real objects standing in the room. They land one by one on the voice, stay locked while the camera moves, and the person walks in front of them.\n\n## Recipe\n- Style `block`. Two or three words per line, two or three lines per block.\n- Main block `behind` the person, beside the head and 10 to 20 percent hidden by hair or shoulder. That overlap sells the depth, but every word must stay readable.\n- Small second block in `front`, low in the picture.\n- One accent word per sentence, with `\"accent_size\": 1.3`.\n- Use `ring` for one short phrase only (2 to 4 words), around the head. Everything else stays in straight blocks.\n- Enter: mostly `drop`. `punch` for the strongest word of the video, `strike` when the voice says \"no\" or \"not\".\n- Colours that work: white plus one strong colour that is NOT the colour of the clothes.\n- The keyword of the call to action stays on screen until the end.",
+  "colors": {"text": ["#ffffff", "#f1f1f4"], "accent": ["#ff6b5e", "#f0291c", "#b80f0a"], "side": "#3a1512", "glow": 0.35},
+  "shots": [
+   {"clip": "1", "from": 0.1, "to": 3.0, "darken": 0.8, "text": [
+    {"style": "block", "words": "I@.3 made@.5 / *this@.8 video@1.1", "x": 720, "y": 330, "size": 110, "accent_size": 1.25, "layer": "behind"},
+    {"style": "block", "words": "with@1.5 one@1.7 prompt@1.9", "x": 960, "y": 900, "size": 90, "layer": "front", "enter": "rise"}]},
+   {"clip": "2", "from": 0.1, "to": 3.0, "darken": 0.8, "hits": [1.4], "text": [
+    {"style": "block", "words": "no@.3 heavy@.5 editing@.8", "x": 960, "y": 470, "size": 72, "ring": 300, "layer": "behind"},
+    {"style": "block", "words": "Comment@1.1 / *“OPUS”@1.4", "x": 960, "y": 860, "size": 115, "accent_size": 1.35, "layer": "front", "enter": "punch"}]}]
+ },
+ "curve-text": {
+  "title": "CURVE: sentences that bend around you",
+  "keyword": "CURVE",
+  "description": "Makes big curved text that builds up around a talking person, word by word on the voice. Use for curved text, text on a path, arc captions, wavy typography, words around the body.",
+  "body": "A sentence rides on a curved line around the person. Each word slides in along the line exactly when it is spoken, and the words get bigger towards the end.\n\n## Recipe\n- Style `curve`, 4 to 8 words on one line. Longer sentences: two curves.\n- `arch` over the head when there is free space above. `wave` from one side to the other. `smile` under the face. `rise` for growing or going up.\n- `\"grow\": [0.7, 1.35]`: small first word, huge last word. The most important word comes last and is the accent.\n- `\"layer\": \"weave\"` lets the line pass behind the head and in front of the body. For `smile` use `front`.\n- Build up: the first curve stays while the second one arrives, then both leave together with the same `end`.\n- Keep your own points at least 60 px away from the picture edge, and never put a front curve over the face.\n- Colours that work: white plus a warm glowing cream.",
+  "colors": {"text": ["#ffffff", "#f7efe2"], "accent": ["#fff6de", "#ffd699", "#ffa852"], "side": "#7a5a3c", "glow": 0.6},
+  "shots": [
+   {"clip": "1", "from": 0.1, "to": 3.0, "darken": 0.8, "text": [
+    {"style": "curve", "words": "your@.3 words@.5 can@.8 go@1.0 *around@1.3 you@1.7", "points": "arch", "size": 84, "grow": [0.75, 1.3], "layer": "behind"},
+    {"style": "curve", "words": "like@2.0 *this@2.2", "points": "smile", "size": 120, "grow": [1, 1.2], "layer": "front"}]},
+   {"clip": "2", "from": 0.1, "to": 3.0, "darken": 0.8, "transition": "whip_up", "hits": [0.7], "text": [
+    {"style": "block", "words": "Comment@.4 / *“CURVE”@.7", "x": 960, "y": 820, "size": 105, "layer": "front", "accent_size": 1.3},
+    {"style": "curve", "words": "and@1.2 I@1.35 will@1.5 send@1.7 it@1.9", "points": "arch", "size": 95, "layer": "behind"}]}]
+ },
+ "motion-tracked-text": {
+  "title": "MOTION: fast camera, locked text",
+  "keyword": "MOTION",
+  "description": "Edits fast camera-move talking clips with 3D text that stays locked through push-ins, rolls and orbits. Use for motion tracking, camera tracked text, energetic multi-scene videos.",
+  "body": "Every clip has one fast camera move, and the text proves that it is really tracked: it turns, comes closer and passes the camera together with the room.\n\n## Recipe\n- One sentence and one camera move per clip: push in, roll, orbit, sideways, pull out. Never two moves in one clip.\n- Style `block` with a low `follow` (0.2 to 0.4), so the viewer clearly sees the text move with the room. Raise it only if the text leaves the picture.\n- Match the entrance to the move: push in = `punch`, sideways = `slide`, pull out = `drop`, up = `rise`.\n- Name the move with the text when the voice does (\"the camera moves\", \"it never slips\").\n- Fast rhythm: 2.5 to 3.5 seconds per scene, `whip` or `zoom` between them, pauses shortened with `faster`.\n- Run `check` after every change: with a fast camera, text reaches the edge quickly.\n- No clips yet? The skill talking-clip-prompts writes the prompts for them.",
+  "colors": {"text": ["#ffffff", "#eef3ff"], "accent": ["#ffe9a8", "#ffc83d", "#f29a0c"], "side": "#4a3108", "glow": 0.45},
+  "shots": [
+   {"clip": "1", "from": 0.1, "to": 3.0, "darken": 0.8, "text": [
+    {"style": "block", "words": "The@.3 *camera@.5 / moves@.9", "x": 700, "y": 330, "size": 95, "layer": "behind", "follow": 0.3, "enter": "punch"},
+    {"style": "block", "words": "the@1.4 text@1.6 / *stays@1.9", "x": 1400, "y": 560, "size": 95, "layer": "behind", "follow": 0.3, "enter": "slide"}]},
+   {"clip": "2", "from": 0.1, "to": 3.0, "darken": 0.8, "transition": "zoom", "hits": [0.8], "text": [
+    {"style": "block", "words": "Comment@.4 / *“MOTION”@.8", "x": 960, "y": 850, "size": 110, "layer": "front", "accent_size": 1.3, "follow": 0.8}]}]
+ },
+ "morph-text": {
+  "title": "MORPH: a sentence that keeps changing",
+  "keyword": "MORPH",
+  "description": "Makes one centred sentence that melts into the next one, turns into picture cards and back into words, on the voice. Use for morphing text, text to images, sentence captions.",
+  "body": "There is only one line of text in the whole video, always in the same place. It builds word by word, glides so it stays centred, then squeezes, goes soft and becomes the next sentence. Once, it becomes three pictures.\n\n## Recipe\n- Style `morph`, one per shot, always the same `y` (about 0.83 of the height, below the face) and the same `size`.\n- 3 to 6 words per line. A sentence with more words becomes two lines that melt into each other.\n- `\"letters\": true` for the first sentence and one more in the middle. The others float up word by word, which is calmer to read.\n- One accent word per line.\n- Text into pictures: end the morph with `[\"\", null]`, start `pictures` 0.1 s later with `from_y` = the `y` of the text. In the next shot show the same pictures with `\"pop\": false` and an `out` second, and let the next words arrive as they shrink.\n- Set `\"keep_pictures\": true` on the shot where the pictures appear, so they stay still during the scene change.\n- `\"loop\": true` and a last word like \"because\" that leads back into the first sentence.\n- Call to action: a second morph line above (`y` about 0.70) with Comment “KEYWORD” that stays until the end.",
+  "colors": {"text": ["#ffffff", "#ffecf3"], "accent": ["#ffd6e6", "#ff5c9e", "#ee1e70"], "side": "#78103e", "glow": 0.6},
+  "loop": true,
+  "shots": [
+   {"clip": "1", "from": 0.5, "to": 3.0, "darken": 0.8, "keep_pictures": true, "text": [
+    {"style": "morph", "y": 893, "size": 104, "letters": true, "lines": [["This@.7 becomes@.95 three@1.3 *pictures@1.6", 2.1], ["", null]]},
+    {"style": "pictures", "images": ["card1.png", "card2.png", "card3.png"], "in": 2.22, "x": 960, "y": 640, "size": 260, "from_y": 893}]},
+   {"clip": "2", "from": 0.1, "to": 3.0, "darken": 0.8, "hits": [2.0], "text": [
+    {"style": "pictures", "images": ["card1.png", "card2.png", "card3.png"], "pop": false, "in": -1, "out": 0.8, "x": 960, "y": 640, "size": 260, "from_y": 893},
+    {"style": "morph", "y": 893, "size": 104, "lines": [["and@.3 then@.5 *words@.95 again@1.2", 1.6], ["Comment@1.75 *“MORPH”@2.0", null]]}]}]
+ },
+ "fast-transitions": {
+  "title": "Fast transitions: whip, zoom, glitch, flash",
+  "keyword": "TRANSITION",
+  "description": "Joins video clips with fast smooth transitions: camera whip, zoom punch, glitch, flash, with matching whoosh sounds. Use for transitions between scenes, whip pan, glitch cut, seamless loop.",
+  "body": "Each transition takes only 8 frames and most of the movement happens in 3 or 4 of them, so it feels fast and never blocks the voice.\n\n## Recipe\n- `whip` = the camera snaps sideways into the next place. The best default. `whip_up` = the same, upwards.\n- `zoom` = punch through into the next scene. Good before a reveal or on a drop of the song.\n- `glitch` = digital tear with split colours. Good for tech topics, once or twice per video.\n- `flash` = white camera flash. Good for photos and outfit changes.\n- Use one main transition for the whole video and at most one other for the big moment.\n- Cut on a beat of the song when nobody speaks. When somebody speaks, cut between two sentences.\n- Works without text: leave `text` out. For clips without a person or with a locked camera set `\"track\": false, \"cutout\": false`, which is much faster.\n- `\"loop\": true` uses the same transition to jump back to the first picture.\n\n## Add your own\nOpen `scripts/transitions.py`. Write a function that gets both pictures and the progress 0 to 1, and add its name to `ALL`.",
+  "colors": {},
+  "loop": true,
+  "shots": [
+   {"clip": "1", "from": 0.5, "to": 2.5},
+   {"clip": "2", "from": 0.1, "to": 2.1, "transition": "whip"},
+   {"clip": "1", "from": 0.6, "to": 2.4, "transition": "zoom"},
+   {"clip": "2", "from": 0.3, "to": 2.3, "transition": "glitch"}]
+ }
+}

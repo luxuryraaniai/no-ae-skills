@@ -1,0 +1,82 @@
+{
+ "size": [
+  1920,
+  1080
+ ],
+ "transition": "whip",
+ "clips": {
+  "1": "clip1.mp4",
+  "2": "clip2.mp4"
+ },
+ "colors": {
+  "text": [
+   "#ffffff",
+   "#f1f1f4"
+  ],
+  "accent": [
+   "#ff6b5e",
+   "#f0291c",
+   "#b80f0a"
+  ],
+  "side": "#3a1512",
+  "glow": 0.35
+ },
+ "shots": [
+  {
+   "clip": "1",
+   "from": 0.1,
+   "to": 3.0,
+   "darken": 0.8,
+   "text": [
+    {
+     "style": "block",
+     "words": "I@.3 made@.5 / *this@.8 video@1.1",
+     "x": 720,
+     "y": 330,
+     "size": 110,
+     "accent_size": 1.25,
+     "layer": "behind"
+    },
+    {
+     "style": "block",
+     "words": "with@1.5 one@1.7 prompt@1.9",
+     "x": 960,
+     "y": 900,
+     "size": 90,
+     "layer": "front",
+     "enter": "rise"
+    }
+   ]
+  },
+  {
+   "clip": "2",
+   "from": 0.1,
+   "to": 3.0,
+   "darken": 0.8,
+   "hits": [
+    1.4
+   ],
+   "text": [
+    {
+     "style": "block",
+     "words": "no@.3 heavy@.5 editing@.8",
+     "x": 960,
+     "y": 470,
+     "size": 72,
+     "ring": 300,
+     "layer": "behind"
+    },
+    {
+     "style": "block",
+     "words": "Comment@1.1 / *“OPUS”@1.4",
+     "x": 960,
+     "y": 860,
+     "size": 115,
+     "accent_size": 1.35,
+     "layer": "front",
+     "enter": "punch"
+    }
+   ]
+  }
+ ]
+}
