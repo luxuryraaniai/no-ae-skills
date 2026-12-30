@@ -14,7 +14,7 @@ Clips are the files the person attached. In claude.ai the cutout model comes fro
 
 **B. Higgsfield Katana (cloud sandbox through the Higgsfield connector)**
 Run every command with the `sandbox_exec` tool. It is free: do not call any generate, upscale or remove-background tool.
-1. Get the skill into the sandbox: `git clone --depth 1 https://github.com/YOUR-GITHUB-NAME/no-ae-skills /home/user/skills-repo` and use `/home/user/skills-repo/skills/<this skill>/scripts`.
+1. Get the skill into the sandbox: `git clone --depth 1 https://github.com/luxuryraaniai/no-ae-skills /home/user/skills-repo` and use `/home/user/skills-repo/skills/<this skill>/scripts`.
 2. `python3 scripts/install.py`
 3. Clips: the person uploads them with the upload widget. Download each media URL with `curl` into the job folder.
 4. Render with `background: true` and `size: "xl"`, then look at the log every minute. A command stops after 15 minutes, so use `render 13` and run it again until it says ready.

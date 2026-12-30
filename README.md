@@ -6,12 +6,12 @@ Give Claude your talking clip and your script. It tracks the camera, cuts you ou
 
 | | Skill | What it does | Download |
 |---|---|---|---|
-| ![blocks](previews/blocks.gif) | **[OPUS](skills/opus-3d-text)** | Solid 3D words standing in your room, behind and in front of you | [opus-3d-text.zip](https://github.com/YOUR-GITHUB-NAME/no-ae-skills/raw/main/dist/opus-3d-text.zip) |
-| ![curve](previews/curve.gif) | **[CURVE](skills/curve-text)** | Sentences that bend around your body, word by word | [curve-text.zip](https://github.com/YOUR-GITHUB-NAME/no-ae-skills/raw/main/dist/curve-text.zip) |
-| | **[MOTION](skills/motion-tracked-text)** | Fast camera moves with text that never slips | [motion-tracked-text.zip](https://github.com/YOUR-GITHUB-NAME/no-ae-skills/raw/main/dist/motion-tracked-text.zip) |
-| ![morph](previews/morph.gif) | **[MORPH](skills/morph-text)** | One sentence that melts into the next one, into pictures and back into words | [morph-text.zip](https://github.com/YOUR-GITHUB-NAME/no-ae-skills/raw/main/dist/morph-text.zip) |
-| ![transitions](previews/transitions.gif) | **[TRANSITIONS](skills/fast-transitions)** | Whip, zoom, glitch and flash with matching sounds | [fast-transitions.zip](https://github.com/YOUR-GITHUB-NAME/no-ae-skills/raw/main/dist/fast-transitions.zip) |
-| | **[CLIP PROMPTS](skills/talking-clip-prompts)** | Script, image and video prompts when you have no clips yet | [talking-clip-prompts.zip](https://github.com/YOUR-GITHUB-NAME/no-ae-skills/raw/main/dist/talking-clip-prompts.zip) |
+| ![blocks](previews/blocks.gif) | **[OPUS](skills/opus-3d-text)** | Solid 3D words standing in your room, behind and in front of you | [opus-3d-text.zip](https://github.com/luxuryraaniai/no-ae-skills/raw/main/dist/opus-3d-text.zip) |
+| ![curve](previews/curve.gif) | **[CURVE](skills/curve-text)** | Sentences that bend around your body, word by word | [curve-text.zip](https://github.com/luxuryraaniai/no-ae-skills/raw/main/dist/curve-text.zip) |
+| | **[MOTION](skills/motion-tracked-text)** | Fast camera moves with text that never slips | [motion-tracked-text.zip](https://github.com/luxuryraaniai/no-ae-skills/raw/main/dist/motion-tracked-text.zip) |
+| ![morph](previews/morph.gif) | **[MORPH](skills/morph-text)** | One sentence that melts into the next one, into pictures and back into words | [morph-text.zip](https://github.com/luxuryraaniai/no-ae-skills/raw/main/dist/morph-text.zip) |
+| ![transitions](previews/transitions.gif) | **[TRANSITIONS](skills/fast-transitions)** | Whip, zoom, glitch and flash with matching sounds | [fast-transitions.zip](https://github.com/luxuryraaniai/no-ae-skills/raw/main/dist/fast-transitions.zip) |
+| | **[CLIP PROMPTS](skills/talking-clip-prompts)** | Script, image and video prompts when you have no clips yet | [talking-clip-prompts.zip](https://github.com/luxuryraaniai/no-ae-skills/raw/main/dist/talking-clip-prompts.zip) |
 
 The previews are made with the built-in demo room, so you can make the same ones on your computer.
 
@@ -27,18 +27,18 @@ The previews are made with the built-in demo room, so you can make the same ones
 
 **Claude Code**
 ```
-claude plugin marketplace add YOUR-GITHUB-NAME/no-ae-skills
+claude plugin marketplace add luxuryraaniai/no-ae-skills
 claude plugin install no-ae-skills@no-ae-skills
 ```
 
 ### Way 2: Higgsfield Katana
 Good for long videos: the work runs on a faster computer in the cloud. Connect Higgsfield to Claude, upload your clips there, then write:
 
-> Use the morph-text skill from https://github.com/YOUR-GITHUB-NAME/no-ae-skills with my Higgsfield clips in Katana. Only free tools, no credits. Script: "..."
+> Use the morph-text skill from https://github.com/luxuryraaniai/no-ae-skills with my Higgsfield clips in Katana. Only free tools, no credits. Script: "..."
 
 ### On your own computer
 ```
-git clone https://github.com/YOUR-GITHUB-NAME/no-ae-skills
+git clone https://github.com/luxuryraaniai/no-ae-skills
 cd no-ae-skills/skills/morph-text
 python scripts/install.py
 python scripts/demo.py demo
